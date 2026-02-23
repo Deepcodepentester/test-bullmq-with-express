@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "bullmq": "^5.70.0",
+    "express": "^5.2.1",
+    "ioredis": "^5.9.3"
+  },
+  "name": "test-bullmq-with-express",
+  "version": "1.0.0",
+  "description": "A minimal project to test and understand how **BullMQ** works inside an **Express.js** application.",
+  "main": "server.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node src/app.js",
+    "worker": "node src/worker.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
